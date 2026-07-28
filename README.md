@@ -3,7 +3,7 @@
 > 안녕하세요, 단순히 분석 결과를 내는 것에 그치지 않고  
 > **데이터 흐름 전체(수집 → 적재 → 시각화 → 서비스)** 를 이해하고 연결하는 데이터 분석가 이정윤입니다.  
 
-📍 **Contact.**  ✉️ sophia9532@naver.com  🔗 https://github.com/businesslee
+📍 **Contact.**  ✉️ businesslee.08@gmail.com  🔗 https://github.com/businesslee
 
 &nbsp;
 | 🛠 Skills | 📌 Certificates |
