@@ -4,6 +4,7 @@
 > **데이터 흐름 전체(수집 → 적재 → 시각화 → 서비스)** 를 이해하고 연결하는 데이터 분석가 이정윤입니다.  
 
 📍 **Contact.**  ✉️ businesslee.08@gmail.com  🔗 https://github.com/businesslee
+https://drive.google.com/file/d/1FHNXQIt_cgh_mgjrnutwe_zSZvRBKYuc/view?usp=sharing
 
 &nbsp;
 | 🛠 Skills | 📌 Certificates |
